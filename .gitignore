@@ -1,0 +1,18 @@
+# ModelSim / GTKWave output
+work/
+transcript
+*.wlf
+*.vcd
+simulation/transcript_*.txt
+!simulation/transcript_all.txt
+
+# Quartus output
+quartus/
+db/
+incremental_db/
+output_files/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
